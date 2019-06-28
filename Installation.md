@@ -6,6 +6,8 @@ ICAAD Software is a portable software. You have only clone the repository or if 
 
 This software only work properly on Windows Server 2016. But, if you are using Windows Server 2012, make sure you have the Service Pack KB2919442 and KB2919335. This services packs are necessary because this software use Python. 
 
-https://www.microsoft.com/en-us/download/details.aspx?id=42153
+Services Packs for Windows Server 2012:
 
-https://www.microsoft.com/en-us/download/details.aspx?id=42334
+KB2919442: https://www.microsoft.com/en-us/download/details.aspx?id=42153
+
+KB2919335: https://www.microsoft.com/en-us/download/details.aspx?id=42334
