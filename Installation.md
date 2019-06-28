@@ -15,4 +15,4 @@ Services Packs for Windows Server 2012 R2:
 
 ***
 
-_This software has been tested on Windows Server 2019 and doesn't work properly. There will be next updates that will fix this._
+_This software has been tested on Windows Server 2019 and _doesn't_ work properly. There will be next updates that will fix this._
