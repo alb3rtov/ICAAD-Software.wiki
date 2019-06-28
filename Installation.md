@@ -12,4 +12,4 @@ Services Packs for Windows Server 2012 R2:
 
 * KB2919335: https://www.microsoft.com/en-us/download/details.aspx?id=42334
 
-__This software has been tested on Windows Server 2019 and doesn't work properly. There will be next updates that will fix this.
+_This software has been tested on Windows Server 2019 and doesn't work properly. There will be next updates that will fix this._
