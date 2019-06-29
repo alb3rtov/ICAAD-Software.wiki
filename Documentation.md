@@ -6,4 +6,5 @@ ICAAD Software is project developed as my final project of my High Studies of Ad
 
 ## How this software works
 
-ICAAD uses two programming languages, `Python 3.6` and `PowerShell 5`.
+ICAAD uses two programming languages, `Python 3.6` and `PowerShell 5`.`
+Python` create the frontend interface where the users will interact, and `PowerShell` create the backend where the _cmdlets_ will run in the background.
