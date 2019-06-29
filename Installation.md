@@ -8,9 +8,9 @@ This software only work properly on Windows Server 2016. But, if you are using W
 
 Services Packs for Windows Server 2012 R2:
 
-* KB2919442: https://www.microsoft.com/en-us/download/details.aspx?id=42153
+> KB2919442: https://www.microsoft.com/en-us/download/details.aspx?id=42153
 
-* KB2919335: https://www.microsoft.com/en-us/download/details.aspx?id=42334
+> KB2919335: https://www.microsoft.com/en-us/download/details.aspx?id=42334
 
 ***
 
