@@ -14,7 +14,7 @@ Imagen de como funciona
 
 ## Menus Scheme
 
-This software includes many options for the basic administration of _Active Directory_. For a good organization of all this options I divided the options depeding on the task. You will find four main menus.
+This software includes many options for the basic administration of _Active Directory_. For a good organization of all this options I divided the options depeding on the task. You will find **four main menus**.
 * Active Directory Installation
 * Active Directory Configuration
 * Active Directory Administration
