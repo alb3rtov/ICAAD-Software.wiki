@@ -47,3 +47,4 @@ There is a organization for all the files that includes this software. The main 
 ![Main Directory](https://i.imgur.com/72HoXzJ.png)
 ![Main Directory](https://i.imgur.com/YhrqG72.png)
 
+The another directories contain images, another executables files and the `.ps1` scripts.
