@@ -29,6 +29,6 @@ Inside of this main menus, you will find another menus and submenus that include
 Imagen de esquemas (rehacer)
 
 ## Code Compilation
-All the `Python` source code has been compile using the software  [auto py to exe](https://github.com/brentvollebregt/auto-py-to-exe)
+All the `Python` source code has been compiled using the software [auto py to exe](https://github.com/brentvollebregt/auto-py-to-exe). This software use `pyinstaller`.
 
 The reason because this software has been compile is because this software, mainly, was develop for Windows Server Core versions (without desktop experience), so **is not necessary install the Python IDLE** to run this software.
