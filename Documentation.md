@@ -12,7 +12,7 @@ The name of this software comes of the acronym **Installation**, **Configuration
 
 ICAAD uses two programming languages, `Python 3.6` and `PowerShell 5`.
 <br>
-**Python** create the frontend interface where the users will interact, and **PowerShell** create the backend where the _cmdlets_ will run in the background. Depending on the options selected by the manager, it will execute one `.ps1` script or another.
+**Python**, that creates the frontend interface where the users will interact, and **PowerShell**, that creates the backend where the _cmdlets_ will run in the background. Depending on the options selected by the manager, it will execute one `.ps1` script or another.
 
 Imagen de como funciona
 
