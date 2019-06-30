@@ -20,4 +20,4 @@ This software includes many options for the basic administration of _Active Dire
 * Active Directory Administration
 * DNS Configuration
 
-Inside of this main menus, you will find another menus that include the Active Directory administration options. 
+Inside of this main menus, you will find another menus and submenus that include the Active Directory administration options. 
