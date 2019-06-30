@@ -44,4 +44,6 @@ The reason because this software has been compiled is because this software, mai
 ## Directory Structure
 There is a organization for all the files that includes this software. The main directory includes three directories and three executables files `.exe` or `.py`.
 
-![Main Directory](https://i.imgur.com/lOwnSzO.png)
+![Main Directory](https://i.imgur.com/bdcDtMK.png)
+![Main Directory](https://i.imgur.com/YhrqG72.png)
+
