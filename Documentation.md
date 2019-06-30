@@ -16,7 +16,7 @@ ICAAD uses two programming languages, `Python 3.6` and `PowerShell 5`.
 
 Imagen de como funciona
 
-## Menus ans Submenus Scheme
+## Menus and Submenus Scheme
 
 This software includes many options for the basic administration of _Active Directory_. For a good organization of all this options I divided the options depeding on the task. You will find **four main menus**.
 * Active Directory Installation
