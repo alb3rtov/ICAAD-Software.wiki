@@ -29,6 +29,6 @@ Inside of this main menus, you will find another menus and submenus that include
 Imagen de esquemas (rehacer)
 
 ## Code Compilation
-All the code has been compile using the software  `[auto py to exe](https://github.com/brentvollebregt/auto-py-to-exe)`
+All the code has been compile using the software  [auto py to exe](https://github.com/brentvollebregt/auto-py-to-exe)
 
 
