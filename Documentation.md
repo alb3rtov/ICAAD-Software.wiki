@@ -31,7 +31,7 @@ Imagen de esquemas (rehacer)
 ## Code Compilation
 All the `Python` source code has been compiled using the software [auto py to exe](https://github.com/brentvollebregt/auto-py-to-exe). This software use `pyinstaller` to compile the code. If you want compile the code without any _third party program_ you can do:
 
-* Install pyinstaller:
+* Install _pyinstaller_:
 `pip install pyinstaller`
 
 * Compile your program:
