@@ -6,7 +6,7 @@ ICAAD Software is project developed as my final project of my High Studies of Ad
 
 ## Why ICAAD?
 
-The name of this software comes to the acronym **Installation**, **Configuration** and **Administration** of **Active Directory**.
+The name of this software comes of the acronym **Installation**, **Configuration** and **Administration** of **Active Directory**.
 
 ## How this software works
 
