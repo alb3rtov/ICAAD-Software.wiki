@@ -42,7 +42,7 @@ Visit the [pyinstaller website](https://www.pyinstaller.org/) for more informati
 The reason because this software has been compiled is because this software, mainly, was developed for Windows Server Core versions (without desktop experience), so **is not necessary install the Python IDLE** to run this software.
 
 ## Directory Structure
-There is a organization for all the files that includes this software. The main directory includes three directories and three executables files `.exe` or `.py`.
+There is a organization for all the files that includes this software. The main directory includes three directories and three executables files `.py` or `.exe`.
 
 ![Main Directory](https://i.imgur.com/72HoXzJ.png)
 ![Main Directory](https://i.imgur.com/YhrqG72.png)
