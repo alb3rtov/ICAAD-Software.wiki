@@ -31,4 +31,4 @@ Imagen de esquemas (rehacer)
 ## Code Compilation
 All the code has been compile using the software  [auto py to exe](https://github.com/brentvollebregt/auto-py-to-exe)
 
-The reason because this software has been compile is because this software, mainly, was develop for Windows Server Core versions (without desktop experience), so is not necessary install the `Python IDLE` for run this software.
+The reason because this software has been compile is because this software, mainly, was develop for Windows Server Core versions (without desktop experience), so **is not necessary install the Python IDLE** for run this software.
