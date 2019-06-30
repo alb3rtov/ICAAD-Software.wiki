@@ -21,3 +21,5 @@ This software includes many options for the basic administration of _Active Dire
 * DNS Configuration
 
 Inside of this main menus, you will find another menus and submenus that include the Active Directory administration options. Here's a scheme of the menus of ICAAD. 
+
+Imagen de esquemas (rehacer)
