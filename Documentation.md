@@ -40,3 +40,8 @@ All the `Python` source code has been compiled using the software [auto py to ex
 Visit the [pyinstaller website](https://www.pyinstaller.org/) for more information.
 
 The reason because this software has been compiled is because this software, mainly, was develop for Windows Server Core versions (without desktop experience), so **is not necessary install the Python IDLE** to run this software.
+
+## Directory Structure
+
+
+![Main Directory](https://i.imgur.com/lOwnSzO.png)
