@@ -49,4 +49,4 @@ There is a organization for all the files that includes this software. The main 
 
 The another directories contain images, another executables files and the `.ps1` scripts.
 
-## ICAAD Software versions GUI and CMD
+## GUI and CMD versions
