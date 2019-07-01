@@ -14,7 +14,7 @@ ICAAD uses two programming languages, `Python 3.6` and `PowerShell 5`.
 <br>
 **Python**, that creates the frontend interface where the users will interact, and **PowerShell**, that creates the backend where the _cmdlets_ will run in the background. Depending on the options selected by the manager, it will execute one `.ps1` script or another.
 
-![ICAAD Working](https://i.imgur.com/achHvCH.png)
+![ICAAD Working](https://i.imgur.com/8sCbie1.png)
 
 ## System Requirements
 It has been establised some specific requirements for the use of this software. 
