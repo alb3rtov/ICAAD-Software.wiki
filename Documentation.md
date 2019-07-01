@@ -61,6 +61,8 @@ The another directories contain images, another executables files and the `.ps1`
 ## GUI and CMD versions
 In the first stages of development of this project it only developed the **CMD Version**, because the _Operating Systems_ which was focus were **Windows Server Core versions**, but, later I decided to develop another versions for those users that prefer a graphical layer instead of the CMD console.
 * GUI Version: Use `Tkinter` to create the graphic interface.
+<br>
 ![GUI Version](https://i.imgur.com/nsRCk6p.png)
 * CMD Version: Creates a numerical menu that shows in the CMD.
+<br>
 ![CMD Version](https://i.imgur.com/3cfgK0b.png)
