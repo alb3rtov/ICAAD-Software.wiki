@@ -19,9 +19,9 @@ Imagen de como funciona
 ## System Requirements
 It has been establised some specific requirements for the use of this software. 
 * Operating System: Windows Server 2016 / 2012 R2
-* RAM memory: At least 4 GB (Windows Core versions may be 2 GB)
+* RAM memory: At least 4 GB (_Windows Core versions may be 2 GB_)
 * Network adapters: At least 2 network cards.
-* Storage (Optional): 2 hard drives
+* Storage (_Optional_): 2 hard drives
 
 In the case of your machine don't meet with all the requirements, the software will notify you that the program **is not be able to run in this computer**.
 
