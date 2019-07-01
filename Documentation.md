@@ -70,5 +70,5 @@ In the first stages of development of this project it only developed the **CMD V
 
 <br/>
 
-<img src="https://i.imgur.com/3cfgK0b.png" alt="CMD Version" width="200"/>
+<img src="https://i.imgur.com/3cfgK0b.png" alt="CMD Version" width="500"/>
 
