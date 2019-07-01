@@ -80,3 +80,10 @@ In the first stages of development of this project it only developed the **CMD V
 <p align="center">
 <img src="https://i.imgur.com/nsRCk6p.png" alt="GUI Version" width="525"/>
 </p>
+
+## More information
+There's a video where you can check how work this software in a Windows Server 2016.
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/0CQ4s1rVH4M" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+If you want to check de complete documentation file go [here](https://informaticaenuno.files.wordpress.com/2019/02/documentacion-icaad-software.pdf) _(This documentation is in **Spanish**)_
