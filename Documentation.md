@@ -23,7 +23,7 @@ It has been establised some specific requirements for the use of this software.
 * Network adapters: At least 2 network cards.
 * Storage (Optional): 2 hard drives
 
-In the case of your machine don't meet with all the requirements, the software will notify you that the program are not be able to run in this computer.
+In the case of your machine don't meet with all the requirements, the software will notify you that the program **is not be able to run in this computer**.
 
 ## Menus and Submenus Scheme
 
