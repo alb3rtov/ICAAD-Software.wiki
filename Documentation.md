@@ -50,6 +50,6 @@ There is a organization for all the files that includes this software. The main 
 The another directories contain images, another executables files and the `.ps1` scripts.
 
 ## GUI and CMD versions
-In the first stages of development of this project it only developed the CMD Version, because the Operating Systems which were focus was Windows Server Core versions, but, later I decided to develop another versions for those users that prefer a graphical layer instead of the console.
+In the first stages of development of this project it only developed the CMD Version, because the Operating Systems which was focus were Windows Server Core versions, but, later I decided to develop another versions for those users that prefer a graphical layer instead of the console.
 * GUI Version
 * CMD Version
