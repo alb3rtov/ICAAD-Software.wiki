@@ -63,12 +63,17 @@ In the first stages of development of this project it only developed the **CMD V
 * GUI Version: Use `Tkinter` to create the graphic interface.
 
 <br/>
+<p align="center">
+<img src="https://i.imgur.com/nsRCk6p.png" alt="GUI Version" width="600"/>
+</p>
 
-![GUI Version](https://i.imgur.com/nsRCk6p.png)
+<br/>
+
 
 * CMD Version: Creates a numerical menu that shows in the CMD.
 
 <br/>
 
-<img src="https://i.imgur.com/3cfgK0b.png" alt="CMD Version" width="500"/>
-
+<p align="center">
+<img src="https://i.imgur.com/3cfgK0b.png" alt="CMD Version" width="600"/>
+</p>
