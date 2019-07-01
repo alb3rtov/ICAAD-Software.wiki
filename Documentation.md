@@ -14,7 +14,7 @@ ICAAD uses two programming languages, `Python 3.6` and `PowerShell 5`.
 <br>
 **Python**, that creates the frontend interface where the users will interact, and **PowerShell**, that creates the backend where the _cmdlets_ will run in the background. Depending on the options selected by the manager, it will execute one `.ps1` script or another.
 
-Imagen de como funciona
+![ICAAD Working](https://i.imgur.com/achHvCH.png)
 
 ## System Requirements
 It has been establised some specific requirements for the use of this software. 
@@ -62,20 +62,21 @@ The another directories contain images, another executables files and the `.ps1`
 
 ## GUI and CMD versions
 In the first stages of development of this project it only developed the **CMD Version**, because the _Operating Systems_ which was focus were **Windows Server Core versions**, but, later I decided to develop another versions for those users that prefer a graphical layer instead of the CMD console.
-* GUI Version: Use `Tkinter` to create the graphic interface.
 
-<br/>
-<p align="center">
-<img src="https://i.imgur.com/nsRCk6p.png" alt="GUI Version" width="525"/>
-</p>
-
-<br/>
-
-
-* CMD Version: Creates a numerical menu that shows in the CMD. The only inputs that the manager have to do will be the number of the menu or option that he want to use or the parameters that the _cmdlets_ need to be completed to be executed.
+* CMD Version: Creates a numerical menu that shows in the CMD. The only inputs that the manager have to do will be the number of the menu or the option that he want to use and the parameters that the _cmdlets_ need to be completed to be executed.
 
 <br/>
 
 <p align="center">
 <img src="https://i.imgur.com/3cfgK0b.png" alt="CMD Version" width="525"/>
+</p>
+
+<br/>
+
+
+* GUI Version: Use `Tkinter` to create the graphic interface. The manger only inputs (with keyboard) that have to do the manager were to complete the _cmdlets_ of **PowerShell**.
+
+<br/>
+<p align="center">
+<img src="https://i.imgur.com/nsRCk6p.png" alt="GUI Version" width="525"/>
 </p>
