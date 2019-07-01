@@ -35,7 +35,7 @@ This software includes many options for the basic administration of _Active Dire
 
 Inside of this main menus, you will find another menus and submenus that include the Active Directory administration options. Here's a scheme of the menus of ICAAD. 
 
-Imagen de esquemas (rehacer)
+![Directory Scheme](https://i.imgur.com/J3pIamk.png)
 
 ## Code Compilation
 All the `Python` source code has been compiled using the software [auto py to exe](https://github.com/brentvollebregt/auto-py-to-exe). This software use `pyinstaller` to compile the code. If you want compile the code without any _third party program_ follow the next steps:
@@ -53,8 +53,10 @@ The reason because this software has been compiled is because this software, mai
 ## Directory Structure
 There is a organization for all the files that includes this software. The main directory includes three directories and three executables files `.py` or `.exe`.
 
-![Main Directory](https://i.imgur.com/72HoXzJ.png)
-![Main Directory](https://i.imgur.com/YhrqG72.png)
+<p align="center">
+<img src="https://i.imgur.com/72HoXzJ.png" alt="Main Directory" width="190"/>
+<img src="https://i.imgur.com/YhrqG72.png" alt="Main Directory" width="190"/>
+</p>
 
 The another directories contain images, another executables files and the `.ps1` scripts.
 
@@ -64,7 +66,7 @@ In the first stages of development of this project it only developed the **CMD V
 
 <br/>
 <p align="center">
-<img src="https://i.imgur.com/nsRCk6p.png" alt="GUI Version" width="600"/>
+<img src="https://i.imgur.com/nsRCk6p.png" alt="GUI Version" width="525"/>
 </p>
 
 <br/>
@@ -75,5 +77,5 @@ In the first stages of development of this project it only developed the **CMD V
 <br/>
 
 <p align="center">
-<img src="https://i.imgur.com/3cfgK0b.png" alt="CMD Version" width="600"/>
+<img src="https://i.imgur.com/3cfgK0b.png" alt="CMD Version" width="525"/>
 </p>
