@@ -72,7 +72,7 @@ In the first stages of development of this project it only developed the **CMD V
 <br/>
 
 
-* CMD Version: Creates a numerical menu that shows in the CMD.
+* CMD Version: Creates a numerical menu that shows in the CMD. The only inputs that the manager have to do will be the number of the menu or option that he want to use or the parameters that the _cmdlets_ need to be completed to be executed.
 
 <br/>
 
