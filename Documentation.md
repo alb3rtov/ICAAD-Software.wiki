@@ -74,7 +74,7 @@ In the first stages of development of this project it only developed the **CMD V
 <br/>
 
 
-* GUI Version: Use `Tkinter` to create the graphic interface. The manger only inputs (with keyboard) that have to do the manager were to complete the _cmdlets_ of **PowerShell**.
+* GUI Version: Use `Tkinter` to create the graphic interface. The only inputs that the manager have to do are to complete the _cmdlets_ of **Powershell**.
 
 <br/>
 <p align="center">
