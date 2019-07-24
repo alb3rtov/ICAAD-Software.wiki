@@ -1,7 +1,7 @@
 # Installation
 
 ICAAD Software is a portable software. You have only clone the repository or if you are using _GIT_ on Windows use: <br/>
-<br/>
+
 
 `git clone https://github.com/alb3rtov/ICAAD-Software.git`
 
