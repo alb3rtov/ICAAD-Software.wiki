@@ -82,8 +82,8 @@ In the first stages of development of this project it only developed the **CMD V
 </p>
 
 ## More information
-[comment]: <>  There's a video where you can check how work this software in a Windows Server 2016.
+[comment]: #  There's a video where you can check how work this software in a Windows Server 2016.
 
-[comment]: <> [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/0CQ4s1rVH4M/0.jpg)](https://www.youtube.com/watch?v=0CQ4s1rVH4M)
+[comment]: # [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/0CQ4s1rVH4M/0.jpg)](https://www.youtube.com/watch?v=0CQ4s1rVH4M)
 
 If you want to check de complete documentation file go [here](https://informaticaenuno.files.wordpress.com/2019/02/documentacion-icaad-software.pdf) _(This documentation is in **Spanish**)_
